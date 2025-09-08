@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Accessing DOM Values</title>
+</head>
+
+<body>
+    <h2>Accessing Value in HTML DOM</h2>
+
+    <!-- Input field -->
+    <label for="username">Enter your name:</label>
+    <input type="text" id="username" placeholder="Type here...">
+    <button onclick="getValue()">Show Value</button>
+
+    <p id="output"></p>
+
+    <script>
+        function getValue() {
+            // Access the input element by ID
+            let inputElement = document.getElementById("username");
+
+            // Get the value entered
+            let value = inputElement.value;
+
+            // Display it in the paragraph
+            document.getElementById("output").innerText = "You entered: " + value;
+        }
+    </script>
+</body>
+
+</html>
